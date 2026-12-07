@@ -5,4 +5,6 @@ This prompt then changed the wording of the peak time question because initially
 The third prompt was: make the interface less plain but keep it user-friendly and keep the red, black and white theme.<br>
 This prompt then changed the interface of the program and made it more visually appealing, at first it was very boring to look at <br><br>
 The fourth prompt was: i like everything now but just remove the yes/no buttons and the website is good to go.<br>
-This prompt removed the yes/no buttons after the text box for the user to input yes/no, this removed the redundancy and made it less confusing to use the web page.
+This prompt removed the yes/no buttons after the text box for the user to input yes/no, this removed the redundancy and made it less confusing to use the web page.<br><br>
+The fifth prompt was: dont change anything in the app but now run my actual Python code in the browser using PyScript, instead of rewriting it<br>
+This prompt helped me try the optional challenge and it worked. This is the link: https://ashesi-trotro-farewise.lovable.app/python/index.html
